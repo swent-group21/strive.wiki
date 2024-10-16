@@ -1,0 +1,1 @@
+Lilian Noé Individual Retrospective: [link](https://docs.google.com/spreadsheets/d/1JeruK3YI8CdoSqMi_ncwMXdM0L-e_qVjpVQWrSnZBFM/edit?usp=sharing)
