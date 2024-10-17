@@ -1,0 +1,1 @@
+Tristan Cendan's Individual Retrospective: [link](https://docs.google.com/spreadsheets/d/1LAxWek5k0l48VZBocuM9lXvP7usAk0lVsndGTEo_H9A/edit?usp=sharing)
