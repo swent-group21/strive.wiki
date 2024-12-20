@@ -33,7 +33,7 @@ You click on one, and you can go back to the screen you saw before. Pfew, safe z
 This looks oddly familiar. By looking a bit further, you realize a few things changed. The timer isn't there anymore, the text is different, and the posts are not the same. You've landed in the groups.
 
 ### Group map
-You try to go back to familiar land. You click on the map at the bottom left. Even this is slightly different. You're just besides a big grey circles with multiple red markers inside. Somehow, you're not in the area of group... By curiosity, you come back to the group screen, and click on the camera icon at the bottom.
+You try to go back to familiar land. You click on the map at the bottom left. Even this is slightly different. You're just besides a big grey circle with multiple red markers inside. Somehow, you're not in the area of group... By curiosity, you come back to the group screen, and click on the camera icon at the bottom.
 
 ### Camera screen
 You can see! Alleluja! The camera has opened. You try to take a picture, but when going to post the challenge, you get an alert that you're not in the group's area. Ah. Frustrated, you go back to the home screen, and try the same thing.
