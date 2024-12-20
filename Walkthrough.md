@@ -21,7 +21,7 @@ Your fear of commitment is lower than your will to discover further what's in th
 ### Profile screen
 You try clicking on your profile again. This time, the screen changes! You set a magnificent profile picture, and go on your way back to the great posts. You look around, and finally decide to add a comment to a post you really enjoy.
 
-###Maximized screen
+### Maximized screen
 It looks amazing! You like the post, and you can see the like count increase instantly. Your opinion matters! It matters so much that you want to voice it. You add a comment to express your love to the post. You spot a marker icon above the post.
 
 ### Map screen
