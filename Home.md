@@ -2,7 +2,7 @@
 
 Here you can find all the administrative sheets and information.
 ### Figma
-It can be found by following this [link](https://www.figma.com/proto/HIe9gpaIDEZEgfSwIKqwFa/M3?node-id=1-2&t=PesTWLtW3SjPXPrS-1).
+It can be found by following this [link](https://www.figma.com/design/HIe9gpaIDEZEgfSwIKqwFa/M3?node-id=1-2&m=dev&t=PesTWLtW3SjPXPrS-1).
 
 ### Team Retrospective 
 It can be found by following this [link](https://docs.google.com/spreadsheets/d/1t3_7VSyJ4s1mrK3_dxfd0KUGH-EshjNrod-vqZR13jA/edit?usp=sharing).
