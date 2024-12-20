@@ -1,7 +1,7 @@
 ## Welcome to **Strive**!
 
 ### Intro screen
-Welcome... You've just landed in the first screen of a mysterious, **Strive**... The first screen is fascinating, it makes you want to see what's further. The more you swipe to the right, the more information you get about what the application is. The mystery is lifting little by little.
+Welcome... You've just landed in the first screen of a mysterious app, **Strive**... The first screen is fascinating, it makes you want to see what's further. The more you swipe to the right, the more information you get about what the application is. The mystery is lifting little by little.
 
 ### Final welcome screen
 Three options appear in front of you. You can sign in, sign up or continue as guest. As you're afraid of commitment, you first try to continue as guest. 
